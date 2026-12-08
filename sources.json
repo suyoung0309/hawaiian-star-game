@@ -1,0 +1,14 @@
+{
+  "note": "HWST 281 Hoʻokele I, University of Hawaiʻi at Mānoa, course handouts supplied by student. Dates and individual authors were not provided. No original course images are redistributed. Coordinates are approximate hand-digitized diagram positions, not catalog astrometry. Some links are simplified teaching paths rather than exact historical or constellation lines.",
+  "sources": {
+    "A": {"title": "Star Line Ka Iwikuamoʻo.pdf", "pages": "pp. 1–3", "use": "star identities, pointers, backbone and genealogy"},
+    "B": {"title": "Star Line Ke Kā o Makaliʻi.pdf", "pages": "pp. 1–4", "use": "identities, five-star bailer, season and meanings"},
+    "C": {"title": "Star Line Ka Lupe a Kawelo.pdf", "pages": "pp. 1–4", "use": "identities, Great Square, island representations, season and cultural meaning"},
+    "D": {"title": "Stellarium Images Ka Iwikuamoʻo.pdf", "pages": "p. 4, Fig. 4", "use": "approximate diagram positions and finding stars; learning links simplified for gameplay"},
+    "E": {"title": "Stellarium Images Ke Kā o Makaliʻi.pdf", "pages": "p. 2, Fig. 2", "use": "approximate diagram positions"},
+    "F": {"title": "Stellarium Images Ka Lupe a Kawelo.pdf", "pages": "pp. 2–4, Figs. 2–4", "use": "approximate diagram positions and names"},
+    "G": {"title": "Polynesian Voyaging Society, Memorizing the Star Map & Meridian Pointers.pdf", "pages": "pp. 2–3", "use": "Mānaiakalani names, declinations, triangle and fishhook map; fishhook intermediate guide points are approximate and unlabeled in the game; the individual Mānaiakalani handout was not supplied"},
+    "H": {"title": "Polynesian Voyaging Society, Telling Time.pdf", "pages": "p. 1", "use": "approximate time from circumpolar rotation"},
+    "I": {"title": "Estimating Latitude with Stars.pdf", "pages": "p. 1", "use": "altitude of the north celestial pole and latitude"}
+  }
+}

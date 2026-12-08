@@ -1,0 +1,755 @@
+{
+  "schemaVersion": 1,
+  "coordinateSystem": {
+    "width": 1000,
+    "height": 600,
+    "note": "Approximate diagram-derived educational positions, not a live sky or precision celestial coordinates. Backbone edges are simplified learning links, not literal constellation boundaries. Fishhook guide points are unlabeled and approximate."
+  },
+  "stages": [
+    {
+      "id": "bailer",
+      "name": "Ke Kā o Makaliʻi",
+      "subtitle": "The Bailer of Makaliʻi",
+      "season": "Winter",
+      "story": "Five bright stars form a canoe bailer. The pattern appears to scoop up Taurus and Orion as they rise and pour them out as they set. It follows Ka Lupe a Kawelo.",
+      "stars": [
+        {
+          "id": "cap",
+          "name": "Hōkūlei",
+          "western": "Capella",
+          "x": 112,
+          "y": 181,
+          "declination": 46,
+          "info": "Wreath star; northern end of the bailer."
+        },
+        {
+          "id": "cas",
+          "name": "Nānāmua",
+          "western": "Castor",
+          "x": 144,
+          "y": 375,
+          "declination": 32,
+          "info": "First twin to rise."
+        },
+        {
+          "id": "pol",
+          "name": "Nānāhope",
+          "western": "Pollux",
+          "x": 168,
+          "y": 396,
+          "declination": 28,
+          "info": "Second twin to rise."
+        },
+        {
+          "id": "pro",
+          "name": "Puana",
+          "western": "Procyon",
+          "x": 346,
+          "y": 450,
+          "declination": 5,
+          "info": "Blossom; a newer Hawaiian name."
+        },
+        {
+          "id": "sir",
+          "name": "ʻAʻā",
+          "western": "Sirius",
+          "x": 560,
+          "y": 428,
+          "declination": -16.5,
+          "info": "Burning brightly; brightest star in the night sky."
+        },
+        {
+          "id": "ple",
+          "name": "Makaliʻi",
+          "western": "Pleiades",
+          "x": 351,
+          "y": 88,
+          "declination": 24,
+          "info": "A star cluster, not a single star."
+        },
+        {
+          "id": "ald",
+          "name": "Hōkūʻula / Kapuahi",
+          "western": "Aldebaran",
+          "x": 394,
+          "y": 174,
+          "declination": 16.5,
+          "info": ""
+        },
+        {
+          "id": "min",
+          "name": "Ke Kuʻukuʻu",
+          "western": "Mintaka",
+          "x": 492,
+          "y": 291,
+          "declination": 0,
+          "info": "Near the celestial equator; rises at Hikina (east)."
+        },
+        {
+          "id": "can",
+          "name": "Kealiʻiokonaikalewa",
+          "western": "Canopus",
+          "x": 888,
+          "y": 500,
+          "declination": -53,
+          "info": "A southern star outside the five-star bailer."
+        }
+      ],
+      "edges": [
+        [
+          "cap",
+          "cas"
+        ],
+        [
+          "cas",
+          "pol"
+        ],
+        [
+          "pol",
+          "pro"
+        ],
+        [
+          "pro",
+          "sir"
+        ]
+      ],
+      "quiz": [
+        {
+          "prompt": "How many bright stars form the core bailer?",
+          "options": [
+            "Three",
+            "Five",
+            "Seven"
+          ],
+          "answer": 1,
+          "explanation": "The bailer is formed by five bright stars."
+        },
+        {
+          "prompt": "Which star is ʻAʻā?",
+          "options": [
+            "Sirius",
+            "Castor",
+            "Polaris"
+          ],
+          "answer": 0,
+          "explanation": "ʻAʻā is Sirius."
+        },
+        {
+          "prompt": "Which season is this line prominent in the early evening?",
+          "options": [
+            "Spring",
+            "Fall",
+            "Winter"
+          ],
+          "answer": 2,
+          "explanation": "The course handout identifies winter."
+        }
+      ],
+      "sources": [
+        "B",
+        "E"
+      ]
+    },
+    {
+      "id": "backbone",
+      "name": "Ka Iwikuamoʻo",
+      "subtitle": "The Backbone",
+      "season": "Spring",
+      "story": "The line stretches from near the north celestial pole toward the Southern Cross. Its vertebra-like pattern also represents generations in a genealogy. Follow the Big Dipper handle toward Arcturus and Spica.",
+      "stars": [
+        {
+          "id": "polaris",
+          "name": "Hōkūpaʻa",
+          "western": "Polaris",
+          "x": 103,
+          "y": 219,
+          "declination": 89,
+          "info": "Fixed star near the north celestial pole."
+        },
+        {
+          "id": "dub",
+          "name": "Hikukahi",
+          "western": "Dubhe",
+          "x": 265,
+          "y": 125,
+          "declination": 62,
+          "info": "With Hikulua, points toward Hōkūpaʻa."
+        },
+        {
+          "id": "mer",
+          "name": "Hikulua",
+          "western": "Merak",
+          "x": 292,
+          "y": 110,
+          "declination": 57,
+          "info": "North pointer with Hikukahi."
+        },
+        {
+          "id": "arc",
+          "name": "Hōkūleʻa",
+          "western": "Arcturus",
+          "x": 458,
+          "y": 328,
+          "declination": 19,
+          "info": "Follow the handle of Nāhiku to this star."
+        },
+        {
+          "id": "spi",
+          "name": "Hikianalia",
+          "western": "Spica",
+          "x": 601,
+          "y": 308,
+          "declination": -11,
+          "info": "Continue from Arcturus toward Spica."
+        },
+        {
+          "id": "cor1",
+          "name": "Meʻe (corner 1)",
+          "western": "Corvus",
+          "x": 644,
+          "y": 244,
+          "declination": null,
+          "info": "One corner of the four-star group Meʻe."
+        },
+        {
+          "id": "cor2",
+          "name": "Meʻe (corner 2)",
+          "western": "Corvus",
+          "x": 653,
+          "y": 225,
+          "declination": null,
+          "info": ""
+        },
+        {
+          "id": "cor3",
+          "name": "Meʻe (corner 3)",
+          "western": "Corvus",
+          "x": 681,
+          "y": 225,
+          "declination": null,
+          "info": ""
+        },
+        {
+          "id": "cor4",
+          "name": "Meʻe (corner 4)",
+          "western": "Corvus",
+          "x": 675,
+          "y": 264,
+          "declination": null,
+          "info": ""
+        },
+        {
+          "id": "gac",
+          "name": "Kaulia",
+          "western": "Gacrux",
+          "x": 855,
+          "y": 361,
+          "declination": -57,
+          "info": "Southern Cross pointer."
+        },
+        {
+          "id": "acr",
+          "name": "Kamolehonua",
+          "western": "Acrux",
+          "x": 893,
+          "y": 383,
+          "declination": -63,
+          "info": "Southern Cross pointer with Kaulia."
+        },
+        {
+          "id": "bet",
+          "name": "Kamailemua",
+          "western": "Beta Centauri",
+          "x": 840,
+          "y": 458,
+          "declination": -60,
+          "info": ""
+        },
+        {
+          "id": "alp",
+          "name": "Kamailehope",
+          "western": "Alpha Centauri",
+          "x": 833,
+          "y": 494,
+          "declination": -61,
+          "info": ""
+        },
+        {
+          "id": "koch",
+          "name": "Holopuni",
+          "western": "Kochab",
+          "x": 200,
+          "y": 264,
+          "declination": 74,
+          "info": "Circumpolar star used to estimate time."
+        }
+      ],
+      "edges": [
+        [
+          "dub",
+          "mer"
+        ],
+        [
+          "dub",
+          "polaris"
+        ],
+        [
+          "dub",
+          "arc"
+        ],
+        [
+          "arc",
+          "spi"
+        ],
+        [
+          "spi",
+          "cor1"
+        ],
+        [
+          "cor1",
+          "cor2"
+        ],
+        [
+          "cor2",
+          "cor3"
+        ],
+        [
+          "cor3",
+          "cor4"
+        ],
+        [
+          "cor4",
+          "cor1"
+        ],
+        [
+          "cor4",
+          "gac"
+        ],
+        [
+          "gac",
+          "acr"
+        ],
+        [
+          "bet",
+          "alp"
+        ],
+        [
+          "bet",
+          "gac"
+        ]
+      ],
+      "quiz": [
+        {
+          "prompt": "What does Ka Iwikuamoʻo mean?",
+          "options": [
+            "The Kite",
+            "The Backbone",
+            "The Bailer"
+          ],
+          "answer": 1,
+          "explanation": "The backbone also symbolizes genealogy."
+        },
+        {
+          "prompt": "Which star is near the north celestial pole?",
+          "options": [
+            "Hōkūpaʻa",
+            "Hikianalia",
+            "Kaulia"
+          ],
+          "answer": 0,
+          "explanation": "Hōkūpaʻa is Polaris."
+        },
+        {
+          "prompt": "Which pair points toward the south celestial pole?",
+          "options": [
+            "Hikukahi and Hikulua",
+            "Nānāmua and Nānāhope",
+            "Kaulia and Kamolehonua"
+          ],
+          "answer": 2,
+          "explanation": "The Southern Cross pair points south."
+        }
+      ],
+      "sources": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "id": "fishhook",
+      "name": "Mānaiakalani",
+      "subtitle": "Navigator’s Triangle and Maui’s Fishhook",
+      "season": null,
+      "story": "A large northern triangle and the southern fishhook help learners recognize this region of the sky. The course overview calls Mānaiakalani “Come from Heaven.”",
+      "stars": [
+        {
+          "id": "den",
+          "name": "Piraʻetea",
+          "western": "Deneb",
+          "x": 180,
+          "y": 101,
+          "declination": 45,
+          "info": ""
+        },
+        {
+          "id": "veg",
+          "name": "Keoe",
+          "western": "Vega",
+          "x": 516,
+          "y": 134,
+          "declination": 39,
+          "info": ""
+        },
+        {
+          "id": "alt",
+          "name": "Humu",
+          "western": "Altair",
+          "x": 318,
+          "y": 267,
+          "declination": 9,
+          "info": ""
+        },
+        {
+          "id": "ant",
+          "name": "Lehuakona",
+          "western": "Antares",
+          "x": 844,
+          "y": 427,
+          "declination": -26,
+          "info": ""
+        },
+        {
+          "id": "sha",
+          "name": "Ka Maka",
+          "western": "Shaula",
+          "x": 674,
+          "y": 479,
+          "declination": -37,
+          "info": ""
+        },
+        {
+          "id": "h1",
+          "name": "Fishhook guide 1",
+          "western": null,
+          "x": 812,
+          "y": 456,
+          "declination": null,
+          "info": "Unlabeled guide point on the course map."
+        },
+        {
+          "id": "h2",
+          "name": "Fishhook guide 2",
+          "western": null,
+          "x": 777,
+          "y": 494,
+          "declination": null,
+          "info": ""
+        },
+        {
+          "id": "h3",
+          "name": "Fishhook guide 3",
+          "western": null,
+          "x": 710,
+          "y": 507,
+          "declination": null,
+          "info": ""
+        },
+        {
+          "id": "h4",
+          "name": "Fishhook guide 4",
+          "western": null,
+          "x": 642,
+          "y": 502,
+          "declination": null,
+          "info": ""
+        }
+      ],
+      "edges": [
+        [
+          "den",
+          "veg"
+        ],
+        [
+          "veg",
+          "alt"
+        ],
+        [
+          "alt",
+          "den"
+        ],
+        [
+          "ant",
+          "h1"
+        ],
+        [
+          "h1",
+          "h2"
+        ],
+        [
+          "h2",
+          "h3"
+        ],
+        [
+          "h3",
+          "h4"
+        ],
+        [
+          "h4",
+          "sha"
+        ]
+      ],
+      "quiz": [
+        {
+          "prompt": "Which three stars form the Navigator’s Triangle?",
+          "options": [
+            "Keoe, Piraʻetea, Humu",
+            "Castor, Pollux, Sirius",
+            "Polaris, Kochab, Spica"
+          ],
+          "answer": 0,
+          "explanation": "Vega, Deneb and Altair form the triangle."
+        },
+        {
+          "prompt": "Which star is Lehuakona?",
+          "options": [
+            "Vega",
+            "Antares",
+            "Altair"
+          ],
+          "answer": 1,
+          "explanation": "Lehuakona is Antares."
+        },
+        {
+          "prompt": "Where is Maui’s Fishhook relative to the triangle?",
+          "options": [
+            "North",
+            "Inside it",
+            "South"
+          ],
+          "answer": 2,
+          "explanation": "The fishhook is in the southern sky."
+        }
+      ],
+      "sources": [
+        "G"
+      ]
+    },
+    {
+      "id": "kite",
+      "name": "Ka Lupe a Kawelo",
+      "subtitle": "The Kite of Kawelo",
+      "season": "Fall",
+      "story": "The Great Square is the core of the kite. Its four named stars honor ancestors of Kawelo and represent four main Hawaiian islands in history, poetry and chant. This line follows Mānaiakalani.",
+      "stars": [
+        {
+          "id": "sch",
+          "name": "Kākuhihewa",
+          "western": "Scheat",
+          "x": 416,
+          "y": 126,
+          "declination": 28,
+          "info": "Represents Oʻahu; honors an ancestor of Kawelo."
+        },
+        {
+          "id": "mar",
+          "name": "Keawe",
+          "western": "Markab",
+          "x": 492,
+          "y": 126,
+          "declination": 15,
+          "info": "Represents Hawaiʻi Island; honors an ancestor of Kawelo."
+        },
+        {
+          "id": "alg",
+          "name": "Piʻilani",
+          "western": "Algenib",
+          "x": 484,
+          "y": 228,
+          "declination": 15,
+          "info": "Represents Maui; honors an ancestor of Kawelo."
+        },
+        {
+          "id": "alph",
+          "name": "Manokalanipō",
+          "western": "Alpheratz",
+          "x": 410,
+          "y": 213,
+          "declination": 29,
+          "info": "Represents Kauaʻi; honors an ancestor of Kawelo."
+        },
+        {
+          "id": "cap",
+          "name": "Poloʻula",
+          "western": "Caph",
+          "x": 239,
+          "y": 217,
+          "declination": 59,
+          "info": ""
+        },
+        {
+          "id": "seg",
+          "name": "Haumea",
+          "western": "Segin",
+          "x": 205,
+          "y": 302,
+          "declination": 64,
+          "info": ""
+        },
+        {
+          "id": "err",
+          "name": "Māweke",
+          "western": "Alrai",
+          "x": 116,
+          "y": 220,
+          "declination": 78,
+          "info": ""
+        },
+        {
+          "id": "ham",
+          "name": "Mōʻīkeha",
+          "western": "Hamal",
+          "x": 416,
+          "y": 377,
+          "declination": 24,
+          "info": ""
+        },
+        {
+          "id": "sher",
+          "name": "Laʻamaikahiki",
+          "western": "Sheratan",
+          "x": 435,
+          "y": 363,
+          "declination": 21,
+          "info": ""
+        },
+        {
+          "id": "dip",
+          "name": "Piʻikea",
+          "western": "Diphda",
+          "x": 657,
+          "y": 312,
+          "declination": -18,
+          "info": ""
+        },
+        {
+          "id": "fom",
+          "name": "Kūkaniloko",
+          "western": "Fomalhaut",
+          "x": 771,
+          "y": 169,
+          "declination": -30,
+          "info": ""
+        },
+        {
+          "id": "ank",
+          "name": "Kaikilani",
+          "western": "Ankaa",
+          "x": 812,
+          "y": 337,
+          "declination": -42,
+          "info": ""
+        },
+        {
+          "id": "ach",
+          "name": "Kalanikauleleāiwi",
+          "western": "Achernar",
+          "x": 892,
+          "y": 469,
+          "declination": -57,
+          "info": ""
+        }
+      ],
+      "edges": [
+        [
+          "sch",
+          "mar"
+        ],
+        [
+          "mar",
+          "alg"
+        ],
+        [
+          "alg",
+          "alph"
+        ],
+        [
+          "alph",
+          "sch"
+        ]
+      ],
+      "quiz": [
+        {
+          "prompt": "What is the core shape of Ka Lupe a Kawelo?",
+          "options": [
+            "A triangle",
+            "The Great Square",
+            "A fishhook"
+          ],
+          "answer": 1,
+          "explanation": "The Great Square forms the kite."
+        },
+        {
+          "prompt": "What do its four main star names honor?",
+          "options": [
+            "Four planets",
+            "Four seasons",
+            "Ancestors of Kawelo"
+          ],
+          "answer": 2,
+          "explanation": "They honor four ancestors of Kawelo."
+        },
+        {
+          "prompt": "Which star line follows Ka Lupe a Kawelo?",
+          "options": [
+            "Ke Kā o Makaliʻi",
+            "Mānaiakalani",
+            "Ka Iwikuamoʻo"
+          ],
+          "answer": 0,
+          "explanation": "Ke Kā o Makaliʻi rises after the kite."
+        }
+      ],
+      "sources": [
+        "C",
+        "F"
+      ]
+    }
+  ],
+  "bonus": [
+    {
+      "prompt": "A circumpolar star moves a quarter circle in about how long?",
+      "options": [
+        "3 hours",
+        "6 hours",
+        "12 hours"
+      ],
+      "answer": 1,
+      "explanation": "A quarter of a roughly 24-hour rotation is six hours."
+    },
+    {
+      "prompt": "At 20° N, what is the approximate altitude of the north celestial pole?",
+      "options": [
+        "20°",
+        "48°",
+        "90°"
+      ],
+      "answer": 0,
+      "explanation": "Its altitude is approximately the observer’s northern latitude."
+    },
+    {
+      "prompt": "Which pair in Ka Iwikuamoʻo helps locate north?",
+      "options": [
+        "Kaulia and Kamolehonua",
+        "Hikukahi and Hikulua",
+        "Keoe and Humu"
+      ],
+      "answer": 1,
+      "explanation": "The Big Dipper pointers help locate the north celestial pole."
+    }
+  ],
+  "bonusSources": [
+    "H",
+    "I",
+    "A"
+  ]
+}
